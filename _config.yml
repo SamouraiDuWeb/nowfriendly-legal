@@ -1,0 +1,6 @@
+title: Now Friendly
+description: Assistance et informations légales de l'application Now Friendly
+lang: fr
+theme: jekyll-theme-primer
+exclude:
+  - README.md
